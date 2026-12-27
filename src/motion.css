@@ -1,0 +1,19 @@
+@keyframes home-arrow-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+@keyframes section-enter {
+  from { opacity: 0.8; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dialog-image-in {
+  from { transform: translateX(var(--slide-distance, 100%)); }
+  to { transform: translateX(0); }
+}
+
+@keyframes dialog-image-out {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-1 * var(--slide-distance, 100%))); }
+}

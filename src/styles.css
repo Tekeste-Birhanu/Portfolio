@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #11151b;
+  --color-surface: #1a212a;
+  --color-chip: #2a313b;
+  --color-accent: #4daa87;
+  --color-highlight: #29c0e7;
+  --color-copy: #e8ebf0;
+  --color-muted: #a9b1bc;
+  --color-on-accent: #0b1f18;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --breakpoint-desktop: 48.0625rem;
+  --breakpoint-mobile: 48rem;
+  --breakpoint-small-phone: 22.5rem;
+  --container-home-compact: 380px;
+}
+
+:root {
+  color-scheme: dark;
+  --background: var(--color-background);
+  --card: var(--color-surface);
+  --chip: var(--color-chip);
+  --accent: var(--color-accent);
+  --highlight: var(--color-highlight);
+  --text: var(--color-copy);
+  --muted: var(--color-muted);
+  --on-accent: var(--color-on-accent);
+  --heading-font: var(--font-mono);
+  --gutter: 64px;
+  --header-height: 96px;
+  --button-height: 64px;
+  --radius: 24px;
+  --body-size: clamp(17px, 1.3vw, 20px);
+  --heading-size: 56px;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 0;
+  scroll-snap-type: none;
+}
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  font-size: var(--body-size);
+  line-height: 1.5;
+}
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--highlight); outline-offset: 4px; }
+::selection { background: var(--accent); color: var(--on-accent); }
+.icon { width: 20px; height: 20px; flex: none; }
+.github-icon { background: currentColor; mask: url('/logos/github.svg') center / contain no-repeat; }
+
+@media (max-height: 700px) and (min-width: 769px) {
+  :root { --header-height: 80px; }
+}
+@media (min-width: 769px) {
+  :root { --header-height: 76px; }
+  html:not(:has(.all-projects-page)) { scroll-snap-type: y mandatory; }
+}
+@media (max-height: 700px) and (min-width: 769px) {
+  #about-title + div { margin-top: 16px; }
+  #about-title + div > * { padding: 16px; }
+  #about-title + div h4 { margin-top: 16px; }
+  #about-title + div > :last-child > div { margin-top: 12px; }
+}
+@media (max-width: 768px) {
+  :root { --gutter: 20px; --header-height: 72px; --radius: 18px; --body-size: 17px; --heading-size: 36px; }
+}
+@media (max-width: 767px) {
+  :root { --body-size: 16px; --heading-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

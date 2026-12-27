@@ -1,0 +1,201 @@
+{
+  "title": "Projects",
+  "featuredLabel": "Featured work",
+  "stackLabel": "Stack",
+  "liveLabel": "Live site",
+  "repoLabel": "Repository",
+  "allTitle": "All projects",
+  "allAction": "All projects",
+  "backAction": "Back to projects",
+  "accessibility": {
+    "previous": "Previous project",
+    "next": "Next project",
+    "carousel": "Featured projects carousel",
+    "choose": "Choose featured project",
+    "show": "Show {name}",
+    "showing": "Showing {name}"
+  },
+  "items": [
+    {
+      "name": "Cloud-Box",
+      "description": "A Google Drive–inspired cloud storage app for storing and managing files and folders.",
+      "highlights": [
+        "Upload and store files securely and organize them in nested folders.",
+        "Preview photos, documents, and media in the browser.",
+        "Search and sort files, access recent or favorites, and restore or permanently remove deleted files."
+      ],
+      "stack": [
+        "React",
+        "Express",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "TypeScript"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Tekeste-Birhanu/Cloud-Box",
+      "featured": true,
+      "order": 0,
+      "images": [
+        {
+          "file": "cloudbox-1.png",
+          "alt": "Cloud-Box sign-in screen with a file browser preview"
+        },
+        {
+          "file": "cloudbox-2.png",
+          "alt": "Cloud-Box My Files screen showing folders and files"
+        }
+      ]
+    },
+    {
+      "name": "Ethio-Dev",
+      "description": "A platform for Ethiopian developers to discover opportunities, find collaborators, and build together in Collabspaces.",
+      "highlights": [
+        "Publish and search collaboration opportunities and discover developers.",
+        "Apply to projects or invite developers directly.",
+        "Use shared Collabspaces for group chat and milestone-based tasks, with private messaging."
+      ],
+      "stack": [
+        "React",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Prisma",
+        "Express",
+        "JavaScript"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Tekeste-Birhanu/Ethio-Dev",
+      "featured": true,
+      "order": 1,
+      "images": [
+        {
+          "file": "ethiodev-1.png",
+          "alt": "Ethio-Dev messaging screen with a conversation open"
+        },
+        {
+          "file": "ethiodev-2.png",
+          "alt": "Ethio-Dev discovery screen listing collaboration opportunities"
+        },
+        {
+          "file": "ethiodev-3.png",
+          "alt": "Ethio-Dev discovery screen showing developer profiles"
+        }
+      ]
+    },
+    {
+      "name": "Rest-Lab",
+      "description": "A REST API learning tool for practicing HTTP methods and exploring requests, responses, and status codes.",
+      "highlights": [],
+      "stack": [
+        "Express",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Tekeste-Birhanu/Rest-Lab",
+      "featured": true,
+      "order": 2,
+      "images": [
+        {
+          "file": "restlab-1.png",
+          "alt": "Rest-Lab workspace showing a request editor and response"
+        },
+        {
+          "file": "restlab-2.png",
+          "alt": "Rest-Lab examples showing HTTP methods and sample requests"
+        },
+        {
+          "file": "restlab-3.png",
+          "alt": "Rest-Lab My APIs screen showing API details and endpoints"
+        }
+      ]
+    },
+    {
+      "name": "Near-Market",
+      "description": "A Telegram Mini App marketplace for new and used items and whole-house rentals, with direct buyer–seller contact on Telegram.",
+      "highlights": [],
+      "stack": [
+        "Express",
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Telegraf"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Tekeste-Birhanu/Near-Market",
+      "featured": true,
+      "order": 3,
+      "images": [
+        {
+          "file": "nearmarket-1.png",
+          "alt": "Near-Market mobile screens for browsing, posting, and viewing a profile"
+        },
+        {
+          "file": "nearmarket-2.png",
+          "alt": "Near-Market admin screens showing dashboard statistics and users"
+        }
+      ]
+    },
+    {
+      "name": "Filter-Bot",
+      "description": "An experimental Telegram bot that filters channel posts using an LLM prompt and forwards relevant messages to your DMs.",
+      "highlights": [
+        "Monitor selected Telegram channels in real time and match posts against a custom Gemini prompt.",
+        "Forward matching posts to a chosen destination with bounded queues and retries for transient errors.",
+        "Support QR login, saved sessions, and daily batch processing with checkpoints via GitHub Actions."
+      ],
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "GramJS (MTProto)",
+        "Google Gemini API",
+        "GitHub Actions"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Tekeste-Birhanu/Filter-Bot",
+      "featured": true,
+      "order": 4,
+      "images": [
+        {
+          "file": "filterbot-1.png",
+          "alt": "Filter-Bot Telegram conversation showing a saved filter prompt"
+        }
+      ]
+    },
+    {
+      "name": "Web-GMS",
+      "description": "A Laravel web application for managing single-branch garages, including customers, vehicles, jobs, inventory, billing, and notifications.",
+      "highlights": [
+        "Manage role-based access, service requests, status history, and multi-mechanic assignments.",
+        "Track inventory, part requests, low-stock alerts, invoices, receipts, and Chapa test payments.",
+        "Provide reports, audit logs, notifications, OTP email verification, scheduled backups, and an admin homepage CMS."
+      ],
+      "stack": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine JS"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "order": 5,
+      "images": []
+    }
+  ],
+  "gallery": {
+    "open": "View {name} screenshots",
+    "title": "{name} screenshots",
+    "close": "Close viewer",
+    "previous": "Previous image",
+    "next": "Next image",
+    "images": "images",
+    "of": "of"
+  }
+}

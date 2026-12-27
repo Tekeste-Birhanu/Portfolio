@@ -1,0 +1,29 @@
+{
+  "name": "Tekeste",
+  "title": "Web Developer · IT Support",
+  "introduction": "I develop web applications and support the computers & networks people rely on.",
+  "photo": "tekeste.webp",
+  "seo": {
+    "title": "Tekeste Birhanu — Web Developer · IT Support",
+    "description": "Tekeste Birhanu is a web developer and IT support professional building useful web apps and helping fix tech problems."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "home": {
+    "greeting": "Hey,",
+    "namePrefix": "I'm",
+    "projectsAction": "What I built",
+    "aboutAction": "About me",
+    "contactAction": "Get in touch",
+    "navigationLabel": "Explore the portfolio"
+  },
+  "accessibility": {
+    "mainNavigation": "Main navigation",
+    "sections": "Portfolio sections",
+    "portrait": "{name} portrait"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Get in touch",
+  "introduction": "Send me a message.",
+  "linksTitle": "Find me here",
+  "methods": [
+    {
+      "name": "Email",
+      "href": "mailto:tekestebirhanu20@gmail.com",
+      "icon": "envelope.svg",
+      "color": "#4DAA87",
+      "external": false
+    },
+    {
+      "name": "GitHub",
+      "href": "https://github.com/Tekeste-Birhanu",
+      "icon": "github.svg",
+      "color": "#E8EBF0",
+      "external": true
+    },
+    {
+      "name": "Telegram",
+      "href": "https://t.me/TekesteBirhanu",
+      "icon": "telegram.svg",
+      "color": "#29A9EA",
+      "external": true
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://linkedin.com/in/tekeste-birhanu",
+      "icon": "linkedin.svg",
+      "color": "#0A82C5",
+      "external": true
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/_tekeste_/",
+      "icon": "instagram.svg",
+      "color": "#E1306C",
+      "external": true
+    }
+  ],
+  "form": {
+    "reachabilityLabel": "How can I reach you?",
+    "reachabilityPlaceholder": "Email, Telegram or phone",
+    "messageLabel": "Message",
+    "spamLabel": "Turnstile spam protection",
+    "loading": "Loading spam protection…",
+    "unconfigured": "Turnstile setup needed before messages can be sent",
+    "send": "Send message",
+    "sendingButton": "Sending…",
+    "invalidReachability": "Enter how to reach you using 1 to 200 characters.",
+    "completeSpam": "Complete the spam check before sending.",
+    "spamUnconfigured": "Spam protection is not set up yet. The form cannot send until Turnstile is connected.",
+    "spamError": "Spam protection could not load. Please refresh and try again.",
+    "sending": "Sending your message…",
+    "sent": "Your message was sent.",
+    "error": "Your message could not be sent. Please try again later."
+  }
+}

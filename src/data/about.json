@@ -1,0 +1,59 @@
+{
+  "title": "About me",
+  "identity": {
+    "title": "Who I am",
+    "name": "Tekeste Birhanu",
+    "description": "I build full-stack web applications that turn ideas into practical solutions. I also provide IT support and network troubleshooting."
+  },
+  "tools": {
+    "title": "My tools",
+    "groups": [
+      {
+        "label": "Web development",
+        "items": [
+          "HTML & CSS",
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Tailwind CSS",
+          "Node.js",
+          "Express",
+          "Laravel (PHP)",
+          "PostgreSQL",
+          "MySQL",
+          "Git & GitHub"
+        ]
+      },
+      {
+        "label": "IT support",
+        "items": ["Hardware setup", "Troubleshooting", "Basic networking"]
+      }
+    ]
+  },
+  "education": [
+    {
+      "qualification": "BSc Information Systems",
+      "institution": "Hawassa University",
+      "year": "2026"
+    }
+  ],
+  "experience": {
+    "title": "Experience",
+    "entries": [
+      {
+        "group": "Learning",
+        "role": "Self-directed web development",
+        "period": "Jun 2026 – Present",
+        "description": "Building my own projects to turn ideas into working web apps."
+      },
+      {
+        "group": "Work",
+        "role": "IT Intern",
+        "organization": "Bank of Abyssinia",
+        "location": "Adama District",
+        "period": "Jul – Sep 2025",
+        "description": "Set up equipment, fixed technical issues and assisted with network and banking systems."
+      }
+    ]
+  }
+}
