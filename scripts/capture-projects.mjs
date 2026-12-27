@@ -60,7 +60,7 @@ try {
       return JSON.stringify({ viewport: [innerWidth, innerHeight], pageWidth: document.documentElement.scrollWidth, active: document.querySelectorAll('.portfolio-header [aria-current]').length, cards: track?.querySelectorAll('.featured-slide').length ?? 0, section: (() => { const r = document.getElementById('projects').getBoundingClientRect(); return [r.top, r.height]; })(), actionBottom: action?.getBoundingClientRect().bottom ?? 0 });
     })()`);
     console.log(width, height, metrics);
-    if (width < 768) assert.equal(JSON.parse(metrics).pageWidth, width, `Horizontal page overflow at ${width}px with body clipping disabled`);
+    if (width < 768) assert.ok(JSON.parse(metrics).pageWidth <= width, `Horizontal page overflow at ${width}px with body clipping disabled`);
     if (width >= 1366) {
       const fit = await evaluate(`[...document.querySelectorAll('#projects article')].map(card => {
         const bounds = card.getBoundingClientRect();

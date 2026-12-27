@@ -30,7 +30,18 @@ Reference asset filenames from JSON. Optional empty content and links are hidden
 
 ## UI structure
 
-`src/App.tsx` contains page layout, navigation, section composition, and contact form. `src/FeaturedProjects.tsx` owns the featured carousel. `src/ProjectCard.tsx` contains project cards and the Details dialog. `src/Button.tsx` and `src/ui.tsx` provide shared controls and primitives.
+`src/App.tsx` selects the portfolio page or the all-projects page. `src/pages/PortfolioPage.tsx` composes the section components; `src/pages/ProjectsPage.tsx` renders the all-projects page.
+
+- `src/components/ui/`: shared Button, Card, Heading, Tag, and icons.
+- `src/components/layout/`: SiteHeader and SiteFooter.
+- `src/components/projects/`: featured carousel, featured and all-project cards, shared card actions and links, and the Details dialog.
+- `src/components/sections/`: Home, Projects, About, and Contact sections.
+- `src/hooks/`: section navigation and Turnstile widget lifecycle.
+- `src/data/`: JSON content and `portfolio.ts`, which provides the TypeScript data types and UI adapter.
+- `functions/api/contact.ts`: Cloudflare Pages contact endpoint.
+- `scripts/`: content validation and the manual browser screenshot and interaction check.
+
+`scripts/validate-content.mjs` validates the JSON files, URLs, and local asset references during build. Its errors identify the JSON filename and field path. Keep content edits in JSON; adding a project should not require a component change.
 
 Tailwind theme tokens, base styles, and breakpoints are in `src/styles.css`; keyframes are in `src/motion.css`. Keep repeated styling in shared components and theme tokens.
 

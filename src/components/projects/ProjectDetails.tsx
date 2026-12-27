@@ -1,34 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import { Button } from './Button';
-import { projectImagePath } from './data/portfolio';
-import type { Project } from './data/portfolio';
-import { ArrowUpRight, CloseIcon, GitHubIcon } from './icons';
-import { Tag } from './ui';
-
-export function ProjectLinks({ project }: { project: Project }) {
-  return (
-    <>
-      {project.liveUrl && <Button styleMode="tailwind" className="col-span-full w-max" href={project.liveUrl} variant="filled" target="_blank" rel="noreferrer">Live <ArrowUpRight className="h-5 w-5" /></Button>}
-      {project.repoUrl && <Button styleMode="tailwind" className="h-12 w-12 !min-h-12 !rounded-[14px] !p-0" href={project.repoUrl} aria-label="Source code" title="Source code" target="_blank" rel="noreferrer"><GitHubIcon /></Button>}
-    </>
-  );
-}
-
-export function ProjectCardActions({ project }: { project: Project }) {
-  const [open, setOpen] = useState(false);
-  const trigger = useRef<HTMLButtonElement>(null);
-  return (
-    <>
-      <div className="mt-auto grid grid-cols-[48px_180px] items-center gap-3 max-mobile:w-full max-mobile:grid-cols-[44px_minmax(0,1fr)]">
-        <ProjectLinks project={project} />
-        <Button styleMode="tailwind" variant="filled" className="h-12 w-[180px] !min-h-12 !rounded-[14px] max-mobile:h-11 max-mobile:w-full max-mobile:!min-h-11 max-mobile:!rounded-xl max-mobile:px-3" ref={trigger} aria-haspopup="dialog" onClick={() => setOpen(true)}>
-          Details <ArrowUpRight className="h-5 w-5" />
-        </Button>
-      </div>
-      {open && <ProjectDetails project={project} onClose={() => { setOpen(false); trigger.current?.focus(); }} />}
-    </>
-  );
-}
+import { Button } from '../ui/Button';
+import { CloseIcon } from '../ui/icons';
+import { Tag } from '../ui/Tag';
+import { projectImagePath } from '../../data/portfolio';
+import type { Project } from '../../data/portfolio';
+import { ProjectLinks } from './ProjectLinks';
 
 export function ProjectDetails({ project, onClose }: { project: Project; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -104,22 +80,5 @@ export function ProjectDetails({ project, onClose }: { project: Project; onClose
         {(project.liveUrl || project.repoUrl) && <div className="flex flex-wrap items-center gap-3"><ProjectLinks project={project} /></div>}
       </div>
     </dialog>
-  );
-}
-
-export function ProjectCard({ project }: { project: Project }) {
-  const cover = project.images[0];
-  return (
-    <article className="flex h-full min-w-0 flex-col overflow-hidden rounded-[18px] bg-surface">
-      {cover
-        ? <div className="grid aspect-[16/10] w-full place-items-center p-3"><img className="block h-full w-full rounded-[12px] border border-chip object-contain object-center" src={projectImagePath(cover.file)} alt={cover.alt} loading="lazy" /></div>
-        : <div className="grid aspect-[16/10] place-items-center p-3 font-mono text-muted">{project.name}</div>}
-      <div className="flex min-w-0 flex-1 flex-col items-stretch gap-4 px-5 pb-5 pt-0">
-        <h3 className="m-0 font-mono text-[clamp(22px,1.8vw,30px)] font-medium leading-tight">{project.name}</h3>
-        <p className="m-0 text-base text-muted">{project.description}</p>
-        <ul className="m-0 flex list-none flex-wrap gap-2 p-0">{project.stack.slice(0, 3).map((item) => <Tag className="text-sm" key={item}>{item}</Tag>)}</ul>
-        <ProjectCardActions project={project} />
-      </div>
-    </article>
   );
 }
