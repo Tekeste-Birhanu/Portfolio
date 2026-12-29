@@ -44,7 +44,7 @@
     "reachabilityPlaceholder": "Email, Telegram or phone",
     "messageLabel": "Message",
     "spamLabel": "Turnstile spam protection",
-    "loading": "Loading spam protection…",
+    "loading": "Spam protection is checking. Complete the check if prompted.",
     "unconfigured": "Turnstile setup needed before messages can be sent",
     "send": "Send message",
     "sendingButton": "Sending…",
@@ -54,6 +54,7 @@
     "spamError": "Spam protection could not load. Please refresh and try again.",
     "sending": "Sending your message…",
     "sent": "Your message was sent.",
+    "rateLimited": "Too many messages were sent recently. Please wait a little and try again.",
     "error": "Your message could not be sent. Please try again later."
   }
 }

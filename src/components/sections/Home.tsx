@@ -9,7 +9,7 @@ export function Home() {
   const { profile } = portfolioData;
   return (
     <section id="home" className="portfolio-section relative flex min-h-[calc(100svh-var(--header-height))] snap-start items-center scroll-mt-0 py-6 max-mobile:min-h-svh max-mobile:items-start max-mobile:pt-[calc(var(--header-height)_+_24px)] desktop:min-h-svh desktop:pb-6 desktop:pt-[74px]" aria-labelledby="home-title"><div className="section-inner mx-auto w-full px-4 min-[48rem]:max-w-[1200px] min-[48rem]:px-16">
-      <div className="grid grid-cols-1 items-center justify-items-center gap-5 translate-y-0 min-[48rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] min-[48rem]:justify-items-stretch min-[48rem]:gap-[clamp(24px,3vw,64px)] min-[48rem]:translate-y-[-50px]">
+      <div className="grid grid-cols-1 items-center justify-items-center gap-5 translate-y-0 min-[48rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] min-[48rem]:justify-items-stretch min-[48rem]:gap-[clamp(24px,3vw,64px)] min-[48rem]:translate-y-[-25px]">
         {profile.photo && <div className="flex aspect-square w-[min(210px,52.5svh,100%)] justify-self-center rounded-full border-8 border-[#1d3b32] p-2 shadow-[0_0_48px_rgb(77_170_135_/_0.22)] min-[48rem]:col-start-2 min-[48rem]:row-start-1 min-[48rem]:w-[min(99%,54.45svh)] min-[48rem]:border-[calc(clamp(8px,1vw,20px)*0.99)] min-[48rem]:p-[calc(clamp(8px,1vw,20px)*0.99)]">
           <img className="h-full w-full rounded-full border-4 border-accent object-cover object-[center_35%]" src={imagePath(profile.photo)} alt={withName(profile.accessibility.portrait, profile.name)} />
         </div>}

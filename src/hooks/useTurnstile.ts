@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Dispatch, SetStateAction } from 'react';
 
 export type ContactStatus = { kind: 'idle' | 'sending' | 'sent' | 'error'; message: string };
+export type TurnstilePhase = 'loading' | 'ready' | 'verified' | 'error' | 'unconfigured';
 
 type TurnstileApi = {
   render: (container: HTMLElement, options: {
@@ -21,10 +21,9 @@ declare global {
 
 export function useTurnstile(
   siteKey: string | undefined,
-  spamError: string,
-  setStatus: Dispatch<SetStateAction<ContactStatus>>,
 ) {
   const [token, setToken] = useState('');
+  const [phase, setPhase] = useState<TurnstilePhase>(siteKey ? 'loading' : 'unconfigured');
   const widgetRef = useRef<HTMLDivElement>(null);
   const widgetId = useRef<string | null>(null);
 
@@ -32,15 +31,16 @@ export function useTurnstile(
     if (!siteKey) return;
     const render = () => {
       if (!window.turnstile || !widgetRef.current || widgetId.current) return;
+      setPhase('ready');
       widgetId.current = window.turnstile.render(widgetRef.current, {
         sitekey: siteKey,
         size: 'flexible',
-        callback: (value) => { setToken(value); setStatus({ kind: 'idle', message: '' }); },
-        'expired-callback': () => setToken(''),
-        'error-callback': () => { setToken(''); setStatus({ kind: 'error', message: spamError }); },
+        callback: (value) => { setToken(value); setPhase('verified'); },
+        'expired-callback': () => { setToken(''); setPhase('ready'); },
+        'error-callback': () => { setToken(''); setPhase('error'); },
       });
     };
-    const onError = () => setStatus({ kind: 'error', message: spamError });
+    const onError = () => setPhase('error');
     let script = document.querySelector<HTMLScriptElement>('script[data-turnstile-script]');
     if (!window.turnstile && !script) {
       script = document.createElement('script');
@@ -59,12 +59,13 @@ export function useTurnstile(
       if (widgetId.current && window.turnstile) window.turnstile.remove(widgetId.current);
       widgetId.current = null;
     };
-  }, [siteKey, spamError, setStatus]);
+  }, [siteKey]);
 
   const resetTurnstile = () => {
     if (widgetId.current && window.turnstile) window.turnstile.reset(widgetId.current);
     setToken('');
+    setPhase(siteKey ? 'ready' : 'unconfigured');
   };
 
-  return { token, setToken, widgetRef, resetTurnstile };
+  return { token, widgetRef, resetTurnstile, phase };
 }

@@ -1,8 +1,8 @@
 # Tekeste Birhanu — Portfolio
 
-My personal portfolio to showcase my web development projects and IT support experience.
+The source code for my professional portfolio website, presenting my web development projects, technical background and contact information.
 
-This responsive site introduces my background, highlights selected projects, and provides a way to get in touch. It includes a featured projects carousel, an all-projects page, and a protected contact form.
+**Live site:** [tekeste.pages.dev](https://tekeste.pages.dev)
 
 ## Tech stack
 

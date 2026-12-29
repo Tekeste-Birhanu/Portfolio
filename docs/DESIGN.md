@@ -14,31 +14,32 @@ Use the supplied content, portrait, dark palette, and existing fonts. Center des
 
 ## Home
 
-- On desktop, place the introduction and actions beside the portrait; keep the three actions in one row and the Scroll link near the bottom.
-- On phones, center the portrait, role, greeting, introduction, and actions below the menu. Place What I built above About me and Get in touch when the actions wrap.
+- On desktop, center the introduction and portrait composition vertically; keep the three actions in one row and the Scroll link near the bottom.
+- On phones, center the portrait, role, greeting, introduction, and actions below the menu. Place What I built above About me and Get in touch when the actions wrap. Show the centered Scroll cue near the bottom of the section.
 
 ## Projects
 
 - Show one featured project at a time. Desktop cards place the image on the left (65%) and vertically centered details on the right (35%); target 65svh card height. The image is centered, uncropped, padded by 24px, rounded 12px, and edged with a subtle 1px `#2A313B` border directly on the card.
 - Desktop arrows overlap the card edges at vertical center. Disable Previous on the first project and Next on the last. Align All projects to the heading row’s right edge.
 - On phones, put the image above the details, show a small part of the next card, and support horizontal swiping. Start content 24px below the menu. Keep cards equal in height, tags at full height, and actions at the bottom. Do not show a separate All projects button under the carousel.
+- Project cards show the first four stack tags and a `+N` tag for any remaining technologies; Details shows the full stack.
 - Keep mouse, trackpad, touch, and keyboard navigation synchronized. One arrow action advances exactly one project; navigation does not loop.
 
 ## About
 
 - Use three equal cards on desktop and three full-width stacked cards on phones.
-- Cards have a `#1A212A` background, 3px green top border, and 18px radius. Titles are 24px bold monospace; group headings are 13px uppercase green; item titles are 17px semibold; supporting text is 15px muted on desktop and 16px on phones.
+- Cards have a `#1A212A` background, 3px green top border, and 18px radius. Titles are 24px bold monospace; group headings are 13px uppercase green; item titles are 17px semibold; supporting text in Who I am and Experience is 17px muted on desktop and 18px on phones.
 - Groups: Profile and Education; Web development and IT support; Learning and Work.
 
 ## Contact
 
-- Desktop: place the heading and contact tiles in the left column, vertically centered against the form. Tiles are equal square cards with 18px corners and 16px gaps; hover and keyboard focus lift them 3px and add a green border.
+- Desktop: place the heading and contact tiles in the left column, centered vertically in the section independently of the form height. Turnstile and feedback states may change the form height without moving the contact tiles. Tiles are equal square cards with 18px corners and 16px gaps; hover and keyboard focus lift them 3px and add a green border.
 - Phones: order heading, form, centered contact icon row, then footer. Each icon button is 48×48px. The Cloudflare Turnstile widget must remain fully visible and usable with flexible sizing and no fixed-height clipping.
 - On desktop, keep at least 48px between the navigation pill and Contact form, and between Contact content and the footer. Keep phone spacing unchanged.
 
 ## All projects and Details
 
-- All projects uses one column on phones, two on tablets, and three on desktop. Each card wraps image and text with no gap. Give the image area 12px padding; show the full image at a consistent 16:10 ratio with 12px corners and a 1px `#2A313B` border. Text starts 12px below the image with 20px side padding. Keep cards in each row equal height and align actions at the bottom. Use 16px descriptions and 14px tags.
+- All projects uses one column on phones, two on tablets, and three on desktop. Each card wraps image and text with no gap. Give the image area 12px padding; show the full image at a consistent 16:10 ratio with 12px corners and a 1px `#2A313B` border. Text starts 12px below the image with 20px side padding. Keep cards in each row equal height and align compact actions at the bottom. Use 16px descriptions and 14px tags.
 - Details uses a dismissible dialog with a visible title and close control, one image at a time, overlaid arrows, description, highlights, stack, and available links. On phones, the dialog fills the screen and uses a compact image height while preserving the full image. Close, Escape, and clicking outside dismiss it; the page behind stays fixed.
 - Close control has no circular border. The dialog image viewer’s arrows disable at either end and do not loop.
 

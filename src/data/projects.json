@@ -26,11 +26,14 @@
       ],
       "stack": [
         "React",
+        "TypeScript",
         "Express",
-        "Node.js",
         "PostgreSQL",
-        "Docker",
-        "TypeScript"
+        "Prisma",
+        "Tailwind CSS",
+        "Node.js",
+        "Object storage",
+        "Docker"
       ],
       "liveUrl": "",
       "repoUrl": "https://github.com/Tekeste-Birhanu/Cloud-Box",
@@ -57,11 +60,11 @@
       ],
       "stack": [
         "React",
-        "PostgreSQL",
-        "Tailwind CSS",
-        "Prisma",
+        "JavaScript",
         "Express",
-        "JavaScript"
+        "WebSockets",
+        "Tailwind",
+        "PostgreSQL"
       ],
       "liveUrl": "",
       "repoUrl": "https://github.com/Tekeste-Birhanu/Ethio-Dev",

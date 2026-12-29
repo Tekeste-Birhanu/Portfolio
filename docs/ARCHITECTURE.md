@@ -55,6 +55,7 @@ Tailwind theme tokens, base styles, and breakpoints are in `src/styles.css`; key
 | 400 | Invalid fields or failed/expired Turnstile token |
 | 413 | Request body exceeds 12,000 bytes |
 | 415 | Request is not JSON |
+| 429 | Cloudflare rate limit blocked a recent request |
 | 502 | Turnstile or Telegram provider failure |
 | 503 | Required server configuration is missing |
 
@@ -65,7 +66,20 @@ Responses contain safe user-facing messages and disable caching. Provider detail
 - `VITE_TURNSTILE_SITE_KEY` is public and is embedded in the frontend build.
 - `TURNSTILE_SECRET_KEY`, `TELEGRAM_BOT_TOKEN`, and `TELEGRAM_CHAT_ID` are server-only values. Use `.dev.vars` for local Pages Function development and encrypted Cloudflare Pages secrets in production.
 - Never place server secrets in source files, `VITE_` variables, logs, or client responses.
-- Validate input before provider requests. Turnstile is the spam control for this version; there is no database or login.
+- Validate input before provider requests. Turnstile checks submissions for automation; the zone-level rate limit below caps repeated requests separately. There is no database or login.
+
+## Contact rate limit
+
+Cloudflare Pages Functions do not expose the Workers Rate Limiting binding in their supported binding set. Protect `POST /api/contact` with a Cloudflare zone-level WAF rate limiting rule instead. This requires the production hostname to be proxied through the Cloudflare zone; the rule is configured outside this repository.
+
+Starter rule for a low-volume personal contact form:
+
+- Match the URI path `/api/contact` (and the production hostname if the zone has other sites).
+- Count requests from the same client IP.
+- Allow 5 requests per 10 minutes, then block that IP for 10 minutes with HTTP `429`.
+- Use a JSON response such as `{"ok":false,"message":"Too many requests. Try again later."}`.
+
+Cloudflare's Free plan allows one rate limiting rule, so check whether that rule slot is already in use. Rate limiting is an edge safeguard and may allow some excess requests while Cloudflare applies mitigation; it is not a strict global counter. The contact form shows a specific retry-later message when it receives `429`. Verify the rule on the deployed custom domain after enabling it. [Cloudflare rate limiting availability and behavior](https://developers.cloudflare.com/waf/rate-limiting-rules/).
 
 ## Local Pages Function
 

@@ -11,22 +11,30 @@
       {
         "label": "Web development",
         "items": [
-          "HTML & CSS",
-          "JavaScript",
-          "TypeScript",
           "React",
-          "Tailwind CSS",
+          "JavaScript",
+          "PostgreSQL",
+          "TypeScript",
           "Node.js",
           "Express",
+          "Tailwind CSS",
           "Laravel (PHP)",
-          "PostgreSQL",
           "MySQL",
           "Git & GitHub"
         ]
       },
       {
         "label": "IT support",
-        "items": ["Hardware setup", "Troubleshooting", "Basic networking"]
+        "items": [
+          "Hardware Setup",
+          "Network Configuration",
+          "Troubleshooting",
+          "System Installation",
+          "Technical Support",
+          "Linux (Basic)",
+          "Microsoft Office",
+          "Command Line"
+        ]
       }
     ]
   },

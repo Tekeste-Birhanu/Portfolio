@@ -14,7 +14,7 @@ export function ProjectsPage() {
           <Button href="/#projects" className="relative h-11 w-11 !min-h-11 !border-0 !bg-transparent !p-0 before:absolute before:inset-1 before:rounded-full before:border before:border-accent/50 before:content-['']" aria-label="Back to projects">
             <svg aria-hidden="true" className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m15 6-6 6 6 6" /></svg>
           </Button>
-          <Heading as="h1" className="min-w-0 text-[length:var(--heading-size)]">{projectContent.allTitle}</Heading>
+          <Heading as="h1" className="min-w-0 text-[length:var(--heading-size)] desktop:text-[44px]">{projectContent.allTitle}</Heading>
         </div>
         <div className="grid w-full grid-cols-1 gap-4 min-[48rem]:grid-cols-2 min-[64.0625rem]:grid-cols-3 min-[48rem]:gap-6">
           {projects.map((project) => <ProjectCard key={project.name} project={project} />)}

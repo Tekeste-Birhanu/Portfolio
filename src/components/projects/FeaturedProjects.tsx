@@ -121,7 +121,7 @@ export function FeaturedProjects() {
           }
         }}>
         {featuredProjects.map((project) => (
-          <div className="featured-slide min-w-0 flex-[0_0_100%] snap-start snap-always max-mobile:flex max-mobile:flex-col max-mobile:items-stretch max-mobile:flex-[0_0_calc(100%-28px)]" key={project.name}><FeaturedProjectCard project={project} /></div>
+          <div className="featured-slide min-w-0 flex-[0_0_100%] snap-start snap-always max-mobile:flex max-mobile:flex-col max-mobile:items-stretch max-mobile:flex-[0_0_calc(100%-20px)]" key={project.name}><FeaturedProjectCard project={project} /></div>
         ))}
       </div>
         <Button styleMode="tailwind" className="absolute right-[-24px] top-1/2 z-[2] h-12 w-12 !min-h-12 !-translate-y-1/2 !p-0 bg-[rgb(17_21_27_/_0.78)] hover:bg-[rgb(17_21_27_/_0.9)] disabled:cursor-default disabled:!opacity-30 disabled:hover:!bg-[rgb(17_21_27_/_0.78)] max-mobile:hidden" aria-label="Next project" disabled={selected >= featuredProjects.length - 1} onClick={() => goTo(selected + 1)}><FeaturedProjectArrow direction="next" /></Button>

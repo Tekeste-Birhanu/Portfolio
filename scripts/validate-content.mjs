@@ -32,6 +32,7 @@ const schemas = {
       reachabilityLabel: 'string', reachabilityPlaceholder: 'text', messageLabel: 'string', spamLabel: 'string',
       loading: 'string', unconfigured: 'text', send: 'string', sendingButton: 'string', invalidReachability: 'string',
       completeSpam: 'string', spamUnconfigured: 'string', spamError: 'string', sending: 'string', sent: 'string', error: 'string',
+      rateLimited: 'string',
     },
   },
 };
